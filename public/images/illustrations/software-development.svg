@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
+<title id="title">Software and web development</title><desc id="desc">Original Logic Break Solutions brand illustration in purple, violet, electric blue and soft neutral colors.</desc>
+<defs>
+ <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#592C46"/><stop offset="1" stop-color="#844869"/></linearGradient>
+ <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9B5B7D"/><stop offset="1" stop-color="#592C46"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#27272A" flood-opacity=".12"/></filter>
+</defs>
+
+<circle cx="450" cy="300" r="218" fill="#F5EBDD"/>
+<circle cx="450" cy="300" r="170" fill="#EBDCE3" opacity=".45"/>
+<g filter="url(#shadow)">
+ <rect x="210" y="145" width="480" height="310" rx="25" fill="#FFFFFF" stroke="#E5D3DC" stroke-width="5"/>
+ <path d="M210 170a25 25 0 0 1 25-25h430a25 25 0 0 1 25 25v38H210z" fill="#27272A"/>
+ <circle cx="244" cy="174" r="7" fill="#FF8B8B"/><circle cx="270" cy="174" r="7" fill="#FFC76B"/><circle cx="296" cy="174" r="7" fill="#8FE0B5"/>
+ <rect x="250" y="245" width="155" height="16" rx="8" fill="#EBDCE3"/>
+ <rect x="250" y="279" width="105" height="13" rx="6" fill="#9B5B7D" opacity=".8"/>
+ <rect x="250" y="309" width="130" height="13" rx="6" fill="#844869" opacity=".75"/>
+ <rect x="250" y="339" width="82" height="13" rx="6" fill="#EBDCE3"/>
+ <rect x="435" y="238" width="205" height="155" rx="16" fill="#FAF6F0"/>
+ <path d="M480 280l-28 30 28 30M595 280l28 30-28 30M555 266l-31 90" fill="none" stroke="url(#g1)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(620 390)"><circle cx="0" cy="0" r="55" fill="#592C46"/><path d="M-19 0h38M0-19v38" stroke="white" stroke-width="10" stroke-linecap="round"/></g>
+<path d="M180 460c45 35 91 50 137 48" fill="none" stroke="#844869" stroke-width="8" stroke-linecap="round" opacity=".55"/>
+
+</svg>

@@ -1,26 +1,122 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Brand Palette */
+  --lbs-buttercream: #F5EBDD;
+  --lbs-buttercream-soft: #FAF4EC;
+  --lbs-plum-wine: #592C46;
+  --lbs-plum-wine-deep: #421E33;
+  --lbs-misty-blue: #C9DCE8;
+  --lbs-misty-soft: #EBF3F8;
+  --lbs-lavender: #EDE7FF;
+  --lbs-gunmetal: #343A40;
+  --lbs-gunmetal-muted: #596068;
+  --lbs-electric-blue: #2563EB;
+  --lbs-electric-blue-hover: #1D4ED8;
+  --lbs-violet: #7C3AED;
+  --lbs-white: #FFFFFF;
+
+  /* Semantic Surfaces & Borders */
+  --background: #FAF4EC;
+  --foreground: var(--lbs-gunmetal);
+  --border-subtle: rgba(52, 58, 64, 0.12);
+  --border-strong: rgba(52, 58, 64, 0.22);
+
+  /* Layout Tokens */
+  --container-max: 1280px;
+  --nav-height: 76px;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-buttercream: var(--lbs-buttercream);
+  --color-buttercream-soft: var(--lbs-buttercream-soft);
+  --color-plum-wine: var(--lbs-plum-wine);
+  --color-plum-wine-deep: var(--lbs-plum-wine-deep);
+  --color-misty-blue: var(--lbs-misty-blue);
+  --color-misty-soft: var(--lbs-misty-soft);
+  --color-lavender: var(--lbs-lavender);
+  --color-gunmetal: var(--lbs-gunmetal);
+  --color-gunmetal-muted: var(--lbs-gunmetal-muted);
+  --color-electric-blue: var(--lbs-electric-blue);
+  --color-electric-blue-hover: var(--lbs-electric-blue-hover);
+  --color-violet: var(--lbs-violet);
+  --color-border-subtle: var(--border-subtle);
+  --color-border-strong: var(--border-strong);
+
+  --font-display: var(--font-display), Georgia, serif;
+  --font-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+  --font-greeting: var(--font-greeting), "Allura", cursive;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  color-scheme: light;
+  overflow-x: clip;
 }
 
 body {
-  background: var(--background);
+  background-color: var(--lbs-white);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+/* Regular-weight Instrument Serif editorial defaults */
+h1, h2, .font-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.025em;
+}
+
+/* Minimalist 2D subtle architectural grid background helper */
+.bg-architectural-grid {
+  background-image:
+    linear-gradient(to right, rgba(52, 58, 64, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(52, 58, 64, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.bg-architectural-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Accessible keyboard focus indicator */
+:focus-visible {
+  outline: 2px solid var(--lbs-violet);
+  outline-offset: 2px;
+}
+
+/* Pre-hydration anti-flash curtain only when first-visit homepage intro is pending */
+html[data-lbs-intro="pending"] body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background-color: #F5EBDD;
+  pointer-events: none;
+}
+
+@keyframes lbs-neural-bar {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(220%);
+  }
+}
+
+.animate-lbs-neural-bar {
+  animation: lbs-neural-bar 1.35s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-lbs-neural-bar {
+    animation: none;
+    transform: translateX(0);
+    width: 100%;
+  }
 }

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
+<title id="title">Creative and digital growth</title><desc id="desc">Original Logic Break Solutions brand illustration in purple, violet, electric blue and soft neutral colors.</desc>
+<defs>
+ <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#592C46"/><stop offset="1" stop-color="#844869"/></linearGradient>
+ <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9B5B7D"/><stop offset="1" stop-color="#592C46"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#27272A" flood-opacity=".12"/></filter>
+</defs>
+
+<circle cx="450" cy="305" r="220" fill="#F5EBDD"/>
+<g filter="url(#shadow)">
+ <rect x="205" y="170" width="310" height="285" rx="22" fill="#FFFFFF" stroke="#E5D3DC" stroke-width="5"/>
+ <rect x="230" y="198" width="260" height="145" rx="12" fill="#F7EFF2"/>
+ <path d="M260 310l65-75 48 48 40-38 52 55z" fill="url(#g1)"/>
+ <circle cx="440" cy="230" r="17" fill="#FFC76B"/>
+ <rect x="235" y="370" width="160" height="14" rx="7" fill="#EBDCE3"/>
+ <rect x="235" y="400" width="105" height="12" rx="6" fill="#9B5B7D" opacity=".8"/>
+</g>
+<g transform="translate(610 315)" filter="url(#shadow)">
+ <circle r="105" fill="url(#g2)"/>
+ <path d="M-48 30l30-34 28 20 42-57" fill="none" stroke="white" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M35-41h17v17" fill="none" stroke="white" stroke-width="10" stroke-linecap="round"/>
+</g>
+<g transform="translate(610 135)">
+ <path d="M0-48l13 35 35 13-35 13L0 48l-13-35-35-13 35-13z" fill="#844869"/>
+</g>
+<circle cx="220" cy="490" r="17" fill="#9B5B7D"/><circle cx="700" cy="480" r="11" fill="#844869"/>
+
+</svg>

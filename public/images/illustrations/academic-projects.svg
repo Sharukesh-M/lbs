@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
+<title id="title">Academic and student project solutions</title><desc id="desc">Original Logic Break Solutions brand illustration in purple, violet, electric blue and soft neutral colors.</desc>
+<defs>
+ <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#592C46"/><stop offset="1" stop-color="#844869"/></linearGradient>
+ <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9B5B7D"/><stop offset="1" stop-color="#592C46"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#27272A" flood-opacity=".12"/></filter>
+</defs>
+
+<circle cx="450" cy="305" r="220" fill="#EBDCE3" opacity=".55"/>
+<g filter="url(#shadow)">
+ <path d="M220 210q105-55 210 0v260q-105-55-210 0z" fill="#FFFFFF" stroke="#E5D3DC" stroke-width="5"/>
+ <path d="M430 210q105-55 210 0v260q-105-55-210 0z" fill="#FAF6F0" stroke="#E5D3DC" stroke-width="5"/>
+ <path d="M430 210v260" stroke="#9B5B7D" stroke-width="5"/>
+ <g stroke="#844869" stroke-width="9" stroke-linecap="round" opacity=".8">
+  <path d="M265 270h115M265 305h130M265 340h95M480 270h110M480 305h130M480 340h90"/>
+ </g>
+ <path d="M320 410l35 35 65-78" fill="none" stroke="#592C46" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(625 165)" filter="url(#shadow)">
+ <path d="M0 0l85 30v55c0 60-38 94-85 115-47-21-85-55-85-115V30z" fill="url(#g1)"/>
+ <path d="M-38 93l27 27 52-59" fill="none" stroke="white" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M180 485q85 38 170 0" fill="none" stroke="#9B5B7D" stroke-width="8" stroke-linecap="round" opacity=".6"/>
+
+</svg>

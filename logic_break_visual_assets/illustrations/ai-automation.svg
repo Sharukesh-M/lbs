@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
+<title id="title">AI and intelligent automation</title><desc id="desc">Original Logic Break Solutions brand illustration in purple, violet, electric blue and soft neutral colors.</desc>
+<defs>
+ <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#592CFF"/><stop offset="1" stop-color="#2563EB"/></linearGradient>
+ <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7C3AED"/><stop offset="1" stop-color="#592CFF"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#24145E" flood-opacity=".12"/></filter>
+</defs>
+
+<circle cx="450" cy="300" r="220" fill="#EDE7FF"/>
+<g stroke="#2563EB" stroke-width="8" opacity=".65" fill="none">
+ <path d="M450 300L300 205M450 300L610 205M450 300L300 420M450 300L610 420M450 300L450 115M450 300L450 490"/>
+</g>
+<g fill="#FFFFFF" stroke="#D9D0F5" stroke-width="5" filter="url(#shadow)">
+ <circle cx="300" cy="205" r="45"/><circle cx="610" cy="205" r="45"/>
+ <circle cx="300" cy="420" r="45"/><circle cx="610" cy="420" r="45"/>
+ <circle cx="450" cy="115" r="38"/><circle cx="450" cy="490" r="38"/>
+</g>
+<g fill="url(#g1)">
+ <circle cx="300" cy="205" r="17"/><circle cx="610" cy="205" r="17"/>
+ <circle cx="300" cy="420" r="17"/><circle cx="610" cy="420" r="17"/>
+ <circle cx="450" cy="115" r="14"/><circle cx="450" cy="490" r="14"/>
+</g>
+<g filter="url(#shadow)">
+ <circle cx="450" cy="300" r="105" fill="url(#g2)"/>
+ <path d="M407 282c0-26 19-46 43-46s43 20 43 46c0 17-9 29-21 39-8 7-11 14-11 23h-22c0-9-3-16-11-23-12-10-21-22-21-39z" fill="#FFFFFF"/>
+ <path d="M429 359h42M432 377h36" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round"/>
+ <path d="M450 254v22M428 279l-12-12M472 279l12-12" stroke="#2563EB" stroke-width="7" stroke-linecap="round"/>
+</g>
+<circle cx="450" cy="300" r="145" fill="none" stroke="#7C3AED" stroke-width="3" stroke-dasharray="8 14" opacity=".6"/>
+
+</svg>
